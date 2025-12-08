@@ -7,6 +7,7 @@ Ground State:
 <tr>
 <th>Option</th>
 <th>Description</th></tr>
+
 </td></tr>
 <tr>
 <td> .no_hf_update() </td>
@@ -14,5 +15,15 @@ Ground State:
 When computing the ground state, converge the GGA portion of a hybrid functional prior to including exact exchange in the calculation. Default is to include exact exchange at all SCF steps. Only relevant for inputs using hybrid functionals
 
 <pre>Example:
-inq::options::ground_state{}.energy_tolerance(1e-8_Ha).no_hf_update()); </pre>
+inq::options::ground_state{}.energy_tolerance(1e-8_Ha).no_hf_update(); </pre>
+
+</td></tr>
+
+<tr>
+<td> .steepest_descent() </td>
+<td colspan="1">&nbsp;
+Use steepest descent as the Eigensolver. Currently the default and only option.
+
+<pre>Example:
+options::ground_state{}.calculate_forces().mixing(0.05).steepest_descent(); </pre>
 
