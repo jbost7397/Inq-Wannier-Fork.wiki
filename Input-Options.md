@@ -3,7 +3,7 @@ Place to save input options (especially the ones we added) for easy reference:
 Ground State: 
 
 <tr>
-<td colspan="1"> .no_hf_update() </td>
+<td> .no_hf_update() </td>
 <td colspan="1">&nbsp;
 When computing the ground state, converge the GGA portion of a hybrid functional prior to including exact exchange in the calculation. Default is to include exact exchange at all SCF steps. Only relevant for inputs using hybrid functionals
 
