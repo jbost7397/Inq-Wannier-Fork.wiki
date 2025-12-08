@@ -30,7 +30,7 @@ options::ground_state{}.calculate_forces().mixing(0.05).steepest_descent(); </pr
 </td></tr>
 
 <tr>
-<td> .mixing </td>
+<td> .mixing() </td>
 <td colspan="1">&nbsp;
 Mixing factor for SCF. Determines how much weight is given to the newly computed density vs the previous density. Default value is 0.3.
 
