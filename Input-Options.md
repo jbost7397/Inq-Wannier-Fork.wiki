@@ -13,3 +13,15 @@ inq::options::ground_state{}.energy_tolerance(1e-8_Ha).no_hf_update()); </pre>
 
 </td></tr>
 
+<tr>
+<td>species</td>
+<td>The species command associates a species name with a given pseudopotential file.&nbsp;
+
+<pre>Syntax:
+species [species name] [xml filename] </pre>
+
+<pre>Example:
+species hydrogen hydrogen.xml </pre>
+
+</td></tr>
+
