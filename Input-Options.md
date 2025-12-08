@@ -27,3 +27,13 @@ Use steepest descent as the Eigensolver. Currently the default and only option.
 <pre>Example:
 options::ground_state{}.calculate_forces().mixing(0.05).steepest_descent(); </pre>
 
+</td></tr>
+
+<tr>
+<td> .mixing </td>
+<td colspan="1">&nbsp;
+Mixing factor for SCF. Determines how much weight is given to the newly computed density vs the previous density. Default value is 0.3.
+
+<pre>Example:
+options::ground_state{}.calculate_forces().mixing(0.05); </pre>
+
