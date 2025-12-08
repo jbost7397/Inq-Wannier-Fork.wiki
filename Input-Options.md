@@ -2,6 +2,7 @@ Place to save input options (especially the ones we added) for easy reference:
 
 Ground State: 
 
+</td></tr>
 <tr>
 <td> .no_hf_update() </td>
 <td colspan="1">&nbsp;
@@ -11,3 +12,4 @@ When computing the ground state, converge the GGA portion of a hybrid functional
 inq::options::ground_state{}.energy_tolerance(1e-8_Ha).no_hf_update()); </pre>
 
 </td></tr>
+
