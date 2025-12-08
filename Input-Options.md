@@ -5,7 +5,7 @@ Ground State:
 <table>
 <tbody>
 <tr>
-<th>Command</th>
+<th>Option</th>
 <th>Description</th></tr>
 </td></tr>
 <tr>
