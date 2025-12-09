@@ -37,3 +37,27 @@ Mixing factor for SCF. Determines how much weight is given to the newly computed
 <pre>Example:
 options::ground_state{}.calculate_forces().mixing(0.05); </pre>
 
+</td></tr>
+
+<tr>
+<td> .energy_tolerance() </td>
+<td colspan="1">&nbsp;
+Sets energy tolerance for SCF calculations. Default is 1e-6 atomic units. 
+
+<pre>Example:
+inq::options::ground_state{}.energy_tolerance(1e-8_Ha); </pre>
+
+</td></tr>
+
+<tr>
+<td> .linear_mixing() 
+.broyden mixing() </td>
+<td colspan="1">&nbsp;
+Mixing algorithm options for SCF calculations. Default is Broyden mixing. 
+
+<pre>Example:
+inq::options::ground_state{}.mixing(0.05).steepest_descent().linear_mixing(); </pre>
+
+
+
+
