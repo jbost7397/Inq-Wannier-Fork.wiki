@@ -58,6 +58,27 @@ Mixing algorithm options for SCF calculations. Default is Broyden mixing.
 <pre>Example:
 inq::options::ground_state{}.mixing(0.05).steepest_descent().linear_mixing(); </pre>
 
+</td></tr>
+
+<tr>
+<td> .max_steps() </td>
+<td colspan="1">&nbsp;
+Sets the maximum number of steps for the SCF calculation. The calculation will complete upon reaching the set energy tolerance or the max steps. Default is 200 
+
+<pre>Example:
+inq::options::ground_state{}.steepest_descent().energy_tolerance(1.e-8_Ha).max_steps(1000); </pre>
+
+</td></tr>
+
+<tr>
+<td> .calc_forces() </td>
+<td colspan="1">&nbsp;
+Tells the SCF solver to calculate and print the forces once the SCF calculation is complete. Default is false, and this option can be added to the ground state chain to calculate and print the forces. 
+
+<pre>Example:
+options::ground_state{}.calculate_forces().mixing(0.05); </pre>
+
+
 
 
 
