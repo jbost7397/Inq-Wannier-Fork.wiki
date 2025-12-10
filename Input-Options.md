@@ -110,6 +110,14 @@ Load previously saved ground state options. Load takes one argument the path to 
 <pre>Example:
 auto read_solver = options::ground_state::load("save_options_ground_state"); </pre>
 
+</td></tr>
+
+</tbody></table>
+
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+
 
 
 
