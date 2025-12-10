@@ -1,8 +1,6 @@
 Place to save input options (especially the ones we added) for easy reference: 
 
-<p align="center">
-    **Ground State**:
-</p>
+<p align="center"><b>Ground State:</b></p>
 
 <table>
 <tbody>
