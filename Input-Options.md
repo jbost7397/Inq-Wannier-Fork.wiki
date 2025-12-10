@@ -93,13 +93,22 @@ inq::options::ground_state{}.energy_tolerance(1e-6_Ha).silent(); </pre>
 <tr>
 <td> save(parallel::communicator & comm, std::string const & dirname) </td>
 <td colspan="1">&nbsp;
-Save the specified ground state options. When running SCF calculations you create an SCF solver. This saves the solver's input. Save takes two inputs, first the parallel communicator (default is comm) and second the path to the directory you are saving too.
+Save the specified ground state options. When running SCF calculations you create an SCF solver. This saves the solver's input. Save takes two arguments, first the parallel communicator (default is comm) and second the path to the directory you are saving too.
 
 <pre>Example:
 parallel::communicator comm{boost::mpi3::environment::get_world_instance()};
 auto solver = options::ground_state{}.calculate_forces().mixing(0.05).steepest_descent().linear_mixing(); 
 solver.save(comm, "save_options_ground_state"); </pre>
 
+</td></tr>
+
+<tr>
+<td> load(std::string const & dirname) </td>
+<td colspan="1">&nbsp;
+Load previously saved ground state options. Load takes one argument the path to the directory the options for the SCF solver should be loaded from. 
+
+<pre>Example:
+auto read_solver = options::ground_state::load("save_options_ground_state"); </pre>
 
 
 
