@@ -137,6 +137,25 @@ inq::options::real_time{}.num_steps(1000).dt(0.05_a) </pre>
 
 </td></tr>
 
+<tr>
+<td> .num_steps(double real_time_steps) </td>
+<td colspan="1">&nbsp;
+Specifies the number of real-time TDDFT steps to be run. Default value is 100. 
+
+<pre>Example:
+inq::options::real_time{}.num_steps(1000).dt(0.05_a) </pre>
+
+</td></tr>
+
+<tr>
+<td> .propagation_time(double value) </td>
+<td colspan="1">&nbsp;
+Sets the number of step so that the total propagation time is (slightly larger than) `value`. Note that this variable directly calculates the number of steps based on the currently defined time-step. Default units are atomic units. Be sure units of `value` match that of the time step
+
+<pre>Example:
+inq::options::real_time{}.propagation_time(100.0_a) </pre>
+
+</td></tr>
 
 
 
