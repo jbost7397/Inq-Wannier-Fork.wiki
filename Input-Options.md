@@ -30,7 +30,7 @@ options::ground_state{}.calculate_forces().mixing(0.05).steepest_descent(); </pr
 </td></tr>
 
 <tr>
-<td> .mixing() </td>
+<td> .mixing(double mixing_factor) </td>
 <td colspan="1">&nbsp;
 Mixing factor for SCF. Determines how much weight is given to the newly computed density vs the previous density. Default value is 0.3.
 
@@ -91,12 +91,14 @@ inq::options::ground_state{}.energy_tolerance(1e-6_Ha).silent(); </pre>
 </td></tr>
 
 <tr>
-<td> .no_subspace_diag() </td>
+<td> save(parallel::communicator & comm, std::string const & dirname) </td>
 <td colspan="1">&nbsp;
-Turns off subspace diagonalization during SCF. Default is false, diagonalize at every step. Don't use this option.
+Save the specified ground state options. When running SCF calculations you create an SCF solver. This saves the solver's input. 
 
 <pre>Example:
-inq::options::ground_state{}.energy_tolerance(1e-6_Ha).no_subspace_diag(); </pre>
+parallel::communicator comm{boost::mpi3::environment::get_world_instance()};
+auto solver = options::ground_state{}.calculate_forces().mixing(0.05).steepest_descent().linear_mixing(); 
+solver.save(comm, "save_options_ground_state"); </pre>
 
 
 
