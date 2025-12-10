@@ -118,9 +118,7 @@ auto read_solver = options::ground_state::load("save_options_ground_state"); </p
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 
-<p align="center">
-    **Real-Time**:
-</p>
+<p align="center"><b>Real-Time:</b></p>
 
 <table>
 <tbody>
