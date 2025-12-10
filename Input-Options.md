@@ -83,10 +83,20 @@ options::ground_state{}.calculate_forces().mixing(0.05); </pre>
 <tr>
 <td> .silent() </td>
 <td colspan="1">&nbsp;
-Turns of printing of any SCF output. SCF will run but nothing is printed. Default is false, with full printing. Be careful with this option, only use if very sure of what you are doing. 
+Turns off printing of any SCF output. SCF will run but nothing is printed. Default is false, with full printing. Be careful with this option, only use if very sure of what you are doing. 
 
 <pre>Example:
 inq::options::ground_state{}.energy_tolerance(1e-6_Ha).silent(); </pre>
+
+</td></tr>
+
+<tr>
+<td> .no_subspace_diag() </td>
+<td colspan="1">&nbsp;
+Turns off subspace diagonalization during SCF. Default is false, diagonalize at every step. Don't use this option.
+
+<pre>Example:
+inq::options::ground_state{}.energy_tolerance(1e-6_Ha).no_subspace_diag(); </pre>
 
 
 
