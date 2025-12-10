@@ -1,6 +1,6 @@
 Place to save input options (especially the ones we added) for easy reference: 
 
-Ground State: 
+**Ground State**: 
 
 <table>
 <tbody>
@@ -118,7 +118,7 @@ auto read_solver = options::ground_state::load("save_options_ground_state"); </p
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 
-Real-Time: 
+**Real-Time**: 
 
 <table>
 <tbody>
