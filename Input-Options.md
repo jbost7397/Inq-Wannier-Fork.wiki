@@ -1,5 +1,11 @@
 Place to save input options (especially the ones we added) for easy reference: 
 
+<p align="center">
+  <span style="font-size: 28px; font-weight: bold;">
+    Ground State:
+  </span>
+</p>
+
 **Ground State**: 
 
 <table>
