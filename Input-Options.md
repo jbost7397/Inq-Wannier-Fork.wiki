@@ -1,12 +1,8 @@
 Place to save input options (especially the ones we added) for easy reference: 
 
 <p align="center">
-  <span style="font-size: 28px; font-weight: bold;">
-    Ground State:
-  </span>
+    **Ground State**:
 </p>
-
-**Ground State**: 
 
 <table>
 <tbody>
@@ -124,7 +120,9 @@ auto read_solver = options::ground_state::load("save_options_ground_state"); </p
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 
-**Real-Time**: 
+<p align="center">
+    **Real-Time**:
+</p>
 
 <table>
 <tbody>
