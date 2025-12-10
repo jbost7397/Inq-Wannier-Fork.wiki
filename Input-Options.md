@@ -138,7 +138,7 @@ inq::options::real_time{}.num_steps(1000).dt(0.05_a) </pre>
 </td></tr>
 
 <tr>
-<td> .num_steps(double real_time_steps) </td>
+<td> .num_steps(double steps) </td>
 <td colspan="1">&nbsp;
 Specifies the number of real-time TDDFT steps to be run. Default value is 100. 
 
