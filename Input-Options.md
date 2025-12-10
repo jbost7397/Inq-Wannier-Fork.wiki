@@ -40,9 +40,9 @@ options::ground_state{}.calculate_forces().mixing(0.05); </pre>
 </td></tr>
 
 <tr>
-<td> .energy_tolerance() </td>
+<td> .energy_tolerance(double etol) </td>
 <td colspan="1">&nbsp;
-Sets energy tolerance for SCF calculations. Default is 1e-6 atomic units. 
+Sets energy tolerance for SCF calculations. Default value is 1e-6 atomic units. Default units are atomic units.
 
 <pre>Example:
 inq::options::ground_state{}.energy_tolerance(1e-8_Ha); </pre>
@@ -61,7 +61,7 @@ inq::options::ground_state{}.mixing(0.05).steepest_descent().linear_mixing(); </
 </td></tr>
 
 <tr>
-<td> .max_steps() </td>
+<td> .max_steps(double steps) </td>
 <td colspan="1">&nbsp;
 Sets the maximum number of steps for the SCF calculation. The calculation will complete upon reaching the set energy tolerance or the max steps. Default is 200 
 
@@ -130,7 +130,7 @@ Real-Time:
 <tr>
 <td> .dt(double time) </td>
 <td colspan="1">&nbsp;
-Time step for real-time TDDFT calculations. Default is 0.01 atomic units. Value should be provided in atomic units. 
+Time step for real-time TDDFT calculations. Default time step is 0.01 atomic units. Default units are atomic units. 
 
 <pre>Example:
 inq::options::real_time{}.num_steps(1000).dt(0.05_a) </pre>
