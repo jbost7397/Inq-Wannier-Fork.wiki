@@ -118,6 +118,25 @@ auto read_solver = options::ground_state::load("save_options_ground_state"); </p
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 
+Real-Time: 
+
+<table>
+<tbody>
+<tr>
+<th>Option</th>
+<th>Description</th></tr>
+
+</td></tr>
+<tr>
+<td> .dt(double time) </td>
+<td colspan="1">&nbsp;
+Time step for real-time TDDFT calculations. Default is 0.01 atomic units. Value should be provided in atomic units. 
+
+<pre>Example:
+inq::options::real_time{}.num_steps(1000).dt(0.05_a) </pre>
+
+</td></tr>
+
 
 
 
